@@ -64,3 +64,7 @@
       input[type="text"] {
        color: blue;
       }
+
+**Pseudo-Classes** - Provide a way for us to select elements “based on information that lies outside of the document tree or that cannot be expressed using the other simple selectors”.
+
+**- selection of information based on information that lies outside the document tree** : 
