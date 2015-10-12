@@ -95,3 +95,16 @@
       E:first-child, E:last-child, E:first-of-type, E:last-of-type, E:only-child, E:only-of-type, 
       E:empty, E:link, E:visited, E:active, E:hover, E:focus, E:target, E:lang(x), E:enabled, 
       E:disabled, E:checked, E:not(s)
+
+**Pseudo-Elements** - Using pseudo-element selectors essentially creates a new virtual element that can be manipulated as though it were its own element.
+
+      <p class="content">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor.</p>
+
+      .content::first-line {
+        color: red;
+      }
+
+      .content::first-letter {
+        color: blue;
+        font-size: 24px;
+      }
