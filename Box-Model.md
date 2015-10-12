@@ -13,3 +13,9 @@ Examples of Block Elements:
       <p>, <div>, <form>, <header>, <nav>, <ul>, <li>, and <h1>.
 
 **Inline Element**
+
+An inline element has, flows along with text content, thus, will not clear previous content to drop to the next line like block elements. Is subject to white-space settings in CSS, will ignore top and bottom margin settings, but will apply left and right margins, and any padding, will ignore the width and height properties, if floated left or right, will automatically become a block-level element, subject to all block characteristics, is subject to the vertical-align property.
+
+Examples of Inline Elements:
+
+      <a>, <span>, <b>, <em>, <i>, <cite>, <mark>, and <code>.
