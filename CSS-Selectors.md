@@ -73,4 +73,25 @@
        color: red;
       }
 
-**- 
+**- Selection of elements that cannot be expressed using other simple selectors** : An example of this is :nth-child(n)
+
+      <ul class='list-item'>
+       <li>One</li>
+       <li>Two</li>
+       <li>Three</li>
+       <li>Four</li>
+       <li>Five</li>
+       <li>Six</li>
+       <li>Seven</li>
+      </ul>
+
+      .list-item li:nth-child(6) {
+       color: red;
+      }
+
+**All Pseudo-Classes**
+
+      E:root, E:nth-child(n), E:nth-last-child(n), E:nth-of-type(n), E:nth-last-of-type(n), 
+      E:first-child, E:last-child, E:first-of-type, E:last-of-type, E:only-child, E:only-of-type, 
+      E:empty, E:link, E:visited, E:active, E:hover, E:focus, E:target, E:lang(x), E:enabled, 
+      E:disabled, E:checked, E:not(s)
