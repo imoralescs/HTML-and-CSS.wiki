@@ -19,3 +19,20 @@ An inline element has, flows along with text content, thus, will not clear previ
 Examples of Inline Elements:
 
       <a>, <span>, <b>, <em>, <i>, <cite>, <mark>, and <code>.
+
+## Box Sizing
+
+Is a CSS property is a width of 200px really mean a rendered width of 200px. The box model combine several CSS properties:
+
+      padding + border + width = actual rendered width
+
+      padding + border + height = actual rendered height
+
+Example:
+
+boxModel math =
+
+width: 100px;
+height: 100px;
+padding: 10px;
+border: 10px;
