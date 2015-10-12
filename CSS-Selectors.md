@@ -1,6 +1,6 @@
 # CSS Selectors
 
-**Universal Selector** - (*) Select every element on the page at once and applied the style we set.
+## Universal Selector - (*) Select every element on the page at once and applied the style we set.
 
 **Element Selector** - Only use the element html tag as the selector.
 
