@@ -37,13 +37,13 @@
 
 **Combinator Selector** - Relationship between 2 or more selectors.
 
-**- Child Selector** - Apply rule to the direct children of great selector. Descendant apply to all child, but this only to the direct child.
+**- Child Selector** :+1:  Apply rule to the direct children of great selector. Descendant apply to all child, but this only to the direct child.
 
       .main > a {
        color: red;
       }
 
-**- Sibling 'Adjacent' Selector** - Apply to the one that immediately follow the element.
+**- Sibling 'Adjacent' Selector** : Apply to the one that immediately follow the element.
 
       h2 + p {
        color: blue;
@@ -67,4 +67,10 @@
 
 **Pseudo-Classes** - Provide a way for us to select elements “based on information that lies outside of the document tree or that cannot be expressed using the other simple selectors”.
 
-**- selection of information based on information that lies outside the document tree** : 
+**- Selection of information based on information that lies outside the document tree** : An example of this is the :visited pseudo-class
+
+      a:visited {
+       color: red;
+      }
+
+**- 
