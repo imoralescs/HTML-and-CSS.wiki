@@ -1,4 +1,4 @@
-# Introduction HTML
+# Introduction to HTML
 
 ## Elements
 
