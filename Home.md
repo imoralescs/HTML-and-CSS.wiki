@@ -46,29 +46,29 @@ The idea that how your document is structured and what tags you use should conve
 
 The <div> element, therefore, is mainly used to group content for targeting with CSS. For example, as a styling container for other elements.
 
-<div class="modal-container">
-  <section class="modal">
-    <h1>Modal Title</h1>
-    <p>Text goes here</p>
-  </section>
-</div>
+      <div class="modal-container">
+        <section class="modal">
+          <h1>Modal Title</h1>
+          <p>Text goes here</p>
+        </section>
+      </div>
 
 **SECTION** - The <section> element is slightly more specific that a <div>. It is applied to a generic section of content that can be grouped together in a semantically meaningful way. 
 
 Because the contents of a <section> are meaningful when grouped together, they should have a “theme”. A <section>’s “theme” should be defined by including a heading element within the element, often immediately after the opening tag. 
 
-<section class="newsletter">
-  <h1>Subscribe to the Newsletter</h1>
-  <form> <!-- ... --> </form>
-</section>
+      <section class="newsletter">
+        <h1>Subscribe to the Newsletter</h1>
+        <form> <!-- ... --> </form>
+      </section>
 
 **ARTICLE** - The <article> element is even more specific than a <section>. It is also applied to a section of content that is semantically related, and should also have a heading. However, this section of content should additionally be “self-contained”. This means that the contents of an <article> should be able to be isolated from the rest of the page and still be meaningful. 
 
-<article class="post">
-  <h1>Article Title</h1>
-  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
-  <p>Quae similitudo in genere etiam humano apparet. Est, ut dicis, inquam...</p>
-</article>
+      <article class="post">
+        <h1>Article Title</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+        <p>Quae similitudo in genere etiam humano apparet. Est, ut dicis, inquam...</p>
+      </article>
 
 ### DIV Or Section Or Article?
 
