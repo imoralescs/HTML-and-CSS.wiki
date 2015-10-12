@@ -89,7 +89,7 @@
        color: red;
       }
 
-**All Pseudo-Classes**
+**- All Pseudo-Classes**
 
       E:root, E:nth-child(n), E:nth-last-child(n), E:nth-of-type(n), E:nth-last-of-type(n), 
       E:first-child, E:last-child, E:first-of-type, E:last-of-type, E:only-child, E:only-of-type, 
