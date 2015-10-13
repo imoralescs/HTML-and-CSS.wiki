@@ -8,7 +8,7 @@ But other than the person analyze the content of the web page like: the search e
 
 ## Elements
 
-Is composed of a beginning tag, an ending tag, and the content between the tag.
+Is composed of a beginning tag, an ending tag, and the content between the tag. The tag, in turn, is made ​​up of special characters: < and > / They are interpreted by the software (browsers) to create HTML-element.
 
       <div>Content to display.</div>
 
