@@ -1,5 +1,11 @@
 # Introduction to HTML
 
+## Semantics 
+
+Web page is not only browsing by people. For man does not easily understand the content of the page, ie, He immediately understand where the menu (navigation), headings, main content, additional content, contact information, etc.
+
+But other than the person analyze the content of the web page like: the search engine, the program reads the text on the screen, etc. For these agents it is very important as a web site, that is, what elements it consists of and how they are interrelated. Consequently, one of the main tasks to be performed web developer is to put meaning in your Web pages, ie make them as clear as possible for the search engine and other systems.
+
 ## Elements
 
 Is composed of a beginning tag, an ending tag, and the content between the tag.
