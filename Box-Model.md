@@ -30,9 +30,22 @@ Is a CSS property is a width of 200px really mean a rendered width of 200px. The
 
 Example:
 
-boxModel math =
+      boxModel math =
 
-width: 100px;
-height: 100px;
-padding: 10px;
-border: 10px;
+        width: 100px;
+        height: 100px;
+        padding: 10px;
+        border: 10px;
+
+      browser will expand box size to 140px
+
+      boxSizing math = 
+
+        width: 100px;
+        height: 100px;
+        padding: 10px;
+        border: 10px;
+
+      browser will reduce the content size, to fix width and height to 100px.
+
+
