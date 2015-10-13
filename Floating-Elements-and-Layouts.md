@@ -52,8 +52,8 @@ A block element, which is set CSS property float with the value left or right, l
 
 ## Methods of Canceling Flow
 
-**Clear** : With CSS property clear which is set to left (cancels flow around the left edge of the cell), right (cancels wrap from the right), or both (cancels wrap element simultaneously with the left and right edges). Depending on the situation, this feature can be applied directly to the block or to create an empty block div with property clear and relevant value. For example: <div style="clear:both"></div> - This unit does not flow around the floating element with the left and right edges.
+**clear** : With CSS property clear which is set to left (cancels flow around the left edge of the cell), right (cancels wrap from the right), or both (cancels wrap element simultaneously with the left and right edges). Depending on the situation, this feature can be applied directly to the block or to create an empty block div with property clear and relevant value. For example: <div style="clear:both"></div> - This unit does not flow around the floating element with the left and right edges.
 
-**Overflow** : With CSS properties overflow with a value of auto or hidden The principle is that the floating elements are placed in a container div which property is overflow But be careful with the property overflow and calculate the possible size of the floating elements.
+**overflow** : With CSS properties overflow with a value of auto or hidden The principle is that the floating elements are placed in a container div which property is overflow But be careful with the property overflow and calculate the possible size of the floating elements.
 
 **:after** : With :after This method consists of adding an invisible block which cancels wrap.
