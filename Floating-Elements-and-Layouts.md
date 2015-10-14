@@ -31,17 +31,17 @@ There are four values the float property can be set to:
         width: 100px;
       }
 
-** 2 - A left/ right float element will try to be as close to the top and left or right of its parent element.**
+**2 - A left/ right float element will try to be as close to the top and left or right of its parent element.**
 
 This is the “optimal” position that a left/right floated element tries to achieve.
 
-** 3 - Previously define element will push a float element down.**
+**3 - Previously define element will push a float element down.**
 
 Any sibling elements previously defined in the document will push the floated element down.
 
-** 4 - A previously declared floated element will be given a more preferable position.**
+**4 - A previously declared floated element will be given a more preferable position.**
 
-** 5 - A floated element should not extend outside its parent element.**
+**5 - A floated element should not extend outside its parent element.**
 
 ## Methods of Canceling Flow
 
