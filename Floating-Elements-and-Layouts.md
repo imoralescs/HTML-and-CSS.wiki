@@ -10,7 +10,7 @@ There are four values the float property can be set to:
  
 ## Rules in float are:
 
-** 1- A floated element is invisible to its parent.**
+**1- A floated element is invisible to its parent.**
 
  a floated element does not exist to its parent element. If a parent element has only floated children within it, it will collapse as though it is empty. This is similar to how a parent element behaves when it has an element absolutely positioned within it.
 
